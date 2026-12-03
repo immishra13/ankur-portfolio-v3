@@ -1,4 +1,4 @@
-# Ankur Mishra — Portfolio v4.0 "Living Model"
+# Ankur Mishra — Portfolio v5.3.6
 
 **Concept: Madhubani roots, modern code — everything revolves around the builder.**
 
@@ -10,7 +10,7 @@ and a big 3D **ANKUR MISHRA**. His living avatar in the centre — drawn on a
 canvas with the white video background removed live, so he floats straight on
 the dark page (no white box, and his face is never cut off on first load).
 Around him float REAL 3D cubes: **Work, Skills, Education, Journey, Proof,
-Hire Me, Contact**. Hover turns a cube, drag rotates it, tap opens its world —
+Hire Me, Contact, Certificates**. Hover turns a cube, drag rotates it, tap opens its world —
 on the phone too, the cubes stay around him.
 
 Tap a box → a bigger side panel opens on THAT box's side, and the avatar gets
