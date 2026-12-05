@@ -33,10 +33,13 @@ Tap a card, it opens that place directly.
 - `index.html` — the orbit, panels, bot, contact cards
 - `styles.css` — full dark theme, 3D name, floating boxes, side panel
 - `app.js` — canvas chroma-key avatar, cube drag, side-following panels, MatchMate matching
-- `avatar-idle.mp4` — 9.7s idle loop · `avatar-dance.mp4` — 8s dance
+- `avatar-idle.mp4` — 9.7s idle loop · `avatar-dance.mp4` + `avatar-dance2/4/5/6.mp4` — 5 rotating dance videos (app.js DANCES list)
 - `avatar.png` — poster still · `og-image.png` — share image
 - `Ankur_Mishra_Tech_Resume.pdf` · `Ankur_Kumar_Mishra_Event_Management_CV.docx`
 - `DESIGN.md` — the design contract (v4.0)
+- `dashboard.html` — visits + visitor feedback dashboard
+- `robots.txt` · `sitemap.xml` — search-engine files
+- `avatar3d.js` + `test-3d.html` — v4.0 leftovers, no longer referenced since v5.0.0 (3D model removed)
 - `assets/viva-campus.jpg` — real VIVA campus photo · `assets/nptel-logo.png` — real transparent NPTEL logo
 
 ## Stack
