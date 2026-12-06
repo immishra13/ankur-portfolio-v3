@@ -29,6 +29,10 @@ projects where he used it). No fake 100%.
 WhatsApp, Gmail, LinkedIn, GitHub, Instagram — icon with the name below it.
 Tap a card, it opens that place directly.
 
+## Certificates
+
+18 earned certificates live in the Certificates cube, newest first — from Kaggle courses to quiz wins. Latest: Claude AI Quiz Challenge (Dec 2026). New certificates go here, not into Education.
+
 ## Files
 - `index.html` — the orbit, panels, bot, contact cards
 - `styles.css` — full dark theme, 3D name, floating boxes, side panel
